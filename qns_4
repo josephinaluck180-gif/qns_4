@@ -1,0 +1,9 @@
+# Define variables
+pages = 85
+cost_per_page = 50  # RWF
+
+# Calculate the total printing cost
+total_cost = pages * cost_per_page
+
+# Print the result
+print(f"The total printing cost is: {total_cost} RWF")
